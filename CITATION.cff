@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the exact Git revision and the particular result used."
+title: "Casibus Perplexis — Reproducibility audit for three partial results on Erdős problems 167 and 644"
+authors:
+  - family-names: "Ibáñez Sánchez"
+    given-names: "Carlos"
+version: "2.0"
+date-released: 2026-12-17
+repository-code: "https://github.com/Ovidio1988/Casibus-Erdos-Audit-v2"
+abstract: "Reproducible checks for two conditional results on Tuza's inequality for split graphs and for the value f(12,7) = 10. Research assisted by ChatGPT and Codex. The general questions are outside the scope of these results."

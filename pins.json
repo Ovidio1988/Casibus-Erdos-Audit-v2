@@ -1,0 +1,568 @@
+{
+ "degree": {
+  "ref": "c23542b512c9cd67b1d35c2121e6932233c708c1",
+  "repository_full_name": "Ovidio1988/Erdos-167-Tuza",
+  "files": {
+   "AuditDegreeFour.lean": [
+    "f50d38aabc339cf44319943d7c8e14489848ad37",
+    "227380e294503d797a04af42258fe0a4a2c6cebb91c5f41a6fb97fe196450fb3"
+   ],
+   "Casibus/Balances.lean": [
+    "2296cd115f5bf1e336d87d1b4b850e7b7bb90707",
+    "b34c63f764d83a01ee53419f3636e60dcaf000197ba584bc4f380b6d453a7d29"
+   ],
+   "Casibus/Bridge.lean": [
+    "7a8f38a965be0fec04a10a72b7bdb01c014d9747",
+    "781b96e76ea8d8ccab11771ebb1f79a4d9b0ad59227d60420cbae7dd279dded5"
+   ],
+   "Casibus/Connected.lean": [
+    "7b2ae431c8c90e8d9bc76c64aec20c0787ba2a82",
+    "4784caba2c1445be4c32cedaedb7e2c645a1ecc1265cb61ad78d002dc61910f5"
+   ],
+   "Casibus/Coordination.lean": [
+    "dca912da190df013c6d7c580a992e240e4e26a7a",
+    "09bbc128fe2d6066ce8a06bd72bdc6f5fa16a02eef0df47684533d62c6022710"
+   ],
+   "Casibus/Cross.lean": [
+    "f6db69dc070e52912176236f4db48b0aa2da1d5a",
+    "cbeecd3480380cf847ffb3a1afc630db56fa76500352078070bab393a4c543f8"
+   ],
+   "Casibus/CrossBase.lean": [
+    "2a284a6eb347c8a2d7b3112844d4546edc8c409d",
+    "dfef9ae282ce49c05b5b62d995cd8d9dfa0a22e862d6c3d59e89b366da173df7"
+   ],
+   "Casibus/CrossBridge.lean": [
+    "021bc4954c1db92c4227adab92d49dda6319451f",
+    "d8fad66b52d2184c9b4943417e691486746a2d2c27ce10f6df3261e4e59c24c5"
+   ],
+   "Casibus/CrossErase.lean": [
+    "05add59065734cabafba6678a13714169e138946",
+    "c9692cb165a41c2dbce118ff696a8106ecf5e8bb779002d4301892f6655c560b"
+   ],
+   "Casibus/CrossNetwork.lean": [
+    "52809c07a283d340bece2e442a57bcd156c7d640",
+    "db267298f70b5924a6b928803ddd0946c8ac952952f8863aaa6db4dd54d4e876"
+   ],
+   "Casibus/DegreeFour.lean": [
+    "f2b9a353dbc678d660249b5ff61e24c42d4b8f3c",
+    "4481d22e3280c29c97ae69361debf356ddf4e6a6fea80ebae3882e8b978d35ae"
+   ],
+   "Casibus/DegreeLists.lean": [
+    "77fa68cc25f20af4c64a6c25c581645d318b3944",
+    "105884f1d616c569b295bb5a2cbc130407d418da9bf92d89b26ac4e396168a95"
+   ],
+   "Casibus/Fair.lean": [
+    "9e8acc50039c626e59ebfc1ef520fb86018f57ca",
+    "1a64bf91f9d1ec24dc4cf97237d7424ada59da0bfe025f3c0731b9d1bbe47120"
+   ],
+   "Casibus/FairBase.lean": [
+    "c1b5dbcffbaeed1d813edfc55308a662d922615f",
+    "74d29e2e74bad48a143ef932723a516a217d4751b096ae823276ef190bfebc35"
+   ],
+   "Casibus/FairLeft.lean": [
+    "5893f67b72bf252bf4f2cd549f73ffc9f7ae3fc8",
+    "6e2fa59e5c6e00e0af30a94388685e93f16d78f6da15ca2d1a582ccb8e7a1239"
+   ],
+   "Casibus/Four.lean": [
+    "e3801a4ab0e2dea38eace3c99f7c119e3cb06d9e",
+    "7d6663a80709e73808a8a5478172415970d4a4b2f600fb1215716150636c6f55"
+   ],
+   "Casibus/Graph.lean": [
+    "21cf76df3bdc5505b8d4a41d2927725660b253a5",
+    "9af52f9c44241645e650875453c64c24c69ba5967eccfe3bf8bf9c947d55ea18"
+   ],
+   "Casibus/Independent.lean": [
+    "bcd04291b6c8574393829e8fba43b1c7133cb674",
+    "daee4c23440123bc7e0d4321e2c61c4810de3af6ba35596bf5f1f922702e40f2"
+   ],
+   "Casibus/Lists.lean": [
+    "448b0102c2715fbe6830ec7c2d1c414cfbea1fd1",
+    "df26cc1da0460b472480349b50380d2b1ce06a46bd75d01140a0f3a85dba2c74"
+   ],
+   "Casibus/ListsBase.lean": [
+    "f8ce6fa5ba07e816106a03d8448518ea43c0c26b",
+    "9b4d696cb33812cea90fd2d51798fef669634f21437151d100ef9f0c341f30d7"
+   ],
+   "Casibus/ListsGather.lean": [
+    "52755d332c41b752704fdaee9f2f0400cfa0029c",
+    "e95e923165fe738f294896b28116e52e6e393c7cb7b56900d8a8eba87b0a9b1f"
+   ],
+   "Casibus/ListsLocal.lean": [
+    "f53e2a0240c8b3ddee5e2387acb175d5ec39038d",
+    "0f0579cee568a9969d754beaec1cdc636fa6fc0a3a5ad05011cce5f9f978f40a"
+   ],
+   "Casibus/ListsRounds.lean": [
+    "805845f224bb8dbbab79f2a93d39db82c7e754b9",
+    "6a84db8ce92f39807424ac6ffdfbe187c1ca4a3696ee9f7afd033eef106a92db"
+   ],
+   "Casibus/ListsState.lean": [
+    "fbbe2708ed5d213065e26beaf34306b08e0b760e",
+    "3f962127864774c4414ecb0161e4e8f1ab95922a7c89803625e6e3211c192890"
+   ],
+   "Casibus/Local.lean": [
+    "5eeb404dc03f394e9cea8b24c62a6e57e664ee6f",
+    "47fc29728903c0142ab6aa20cb5f765c61b8baa61bc00a746fb4f0e53f2f9689"
+   ],
+   "Casibus/Margin.lean": [
+    "a297f7fac32d8dd66625d56bebec176170ffdcba",
+    "6b886d2abd61b38185d3e56d17a3aa29f10ae49108b26dc908b20201f2c0eed2"
+   ],
+   "Casibus/MinMatching.lean": [
+    "87515f4ab1e1167a6f1397b8a80fdb42fa445043",
+    "a9a0f00e3dfc3a96fc0e48d52d1922fa621953f7df6f15984b5351c1a7adcf29"
+   ],
+   "Casibus/MinMatchingGap.lean": [
+    "52ec6fe59b4e18833b056ba7494b3f9fc311805b",
+    "3dc0ce7cd6bf7fa3c23fed1ac04ba708d527475dbb771f305b292e8425569708"
+   ],
+   "Casibus/MinMatchingResidual.lean": [
+    "87f44c047a87120894e19cbce92b4b793c8bdd54",
+    "cfd29f119434ff4962f62a60b74570086e7dbf0c23688ad501ad55746f5e3f0c"
+   ],
+   "Casibus/MinMatchingTypes.lean": [
+    "2ee1a791e6bb84b42ff4531b69946ddbcd729917",
+    "734425c3849f31333f9572d02fa2e3068a814cf681d232c63ddde0d390bc2c10"
+   ],
+   "Casibus/Pair.lean": [
+    "9b565fa0686ea6e8f3eec8bff70e510189829e4e",
+    "68f38816b1c7389defa15c9decfb908c427d602bece237d055ecc762b058fc4d"
+   ],
+   "Casibus/Profiles.lean": [
+    "df72a27477b27b1983d1e81223d31dda4d92a9bb",
+    "fe141f963fcd3d013991ca0d3dae7fe4e80b0272ec8e12e639edf6f0b75856e3"
+   ],
+   "Casibus/Profiles12.lean": [
+    "2cafc460681ed2c91547fabc33f5ada188e0bd70",
+    "527e90751553bfcd27e5cc0fba7c43b8001bffadc51e970ed7ae9806a8bd9fdd"
+   ],
+   "Casibus/Robust.lean": [
+    "9b6621bc2eca54c968d4f23fd39de544934fc08f",
+    "fc76c785d329852b694b833bed467c66b03ecc5b1ecb7329d1d301aed649ce73"
+   ],
+   "Casibus/Short.lean": [
+    "7e0f00f333ad32371513138102727bc2c5e9c439",
+    "8d50b004e4c193be677f0aa6fbdc4ba753886952f7d5ac5d89d18f0613f5ba50"
+   ],
+   "Casibus/SplitBase.lean": [
+    "6e161aafbfca9ef7947ca7d702b1b285650446c5",
+    "06ffde1809aa9246563206ea674cc40e01edb6b491e178e5bcbf08e36a066107"
+   ],
+   "Casibus/SplitExample.lean": [
+    "bcace465b908069ba800058c7400e1986bc5c458",
+    "84b996d02047615e63d0d751307c193832ad374e58fb3a2b0ed1aea1134a5abc"
+   ],
+   "Casibus/SplitFinite.lean": [
+    "c0888872fadd553ae8adebc3e31d24420bc2812a",
+    "31eb7f33489c318c5be758cce277fc1af578758cd9cecc1f2895b51d6e9a97fe"
+   ],
+   "Casibus/SplitPacking.lean": [
+    "501f7f6a4a61113478efd65f8f0f5c9450cf4289",
+    "a0efd7723da8a14d9ebd7d51806cfe731ecff9812c0c553945a8163b3c4142d3"
+   ],
+   "Casibus/SplitSupport.lean": [
+    "ba0dbe58675c120da2e59b9a8845ec5b3daf0371",
+    "863eb070777bd31838b6a2c3fb583b7db9ed765f60ceeeb1fe1a25b6f5696189"
+   ],
+   "Casibus/Terminal.lean": [
+    "19a60a90077fc98844313859bad686e1dbed46f0",
+    "1486e7339b51f4ea12f2a442a3d625be7341d817668d7ef1f791001d8e76a8e5"
+   ],
+   "Casibus/TerminalErase.lean": [
+    "8e762247df8fb3a1547cb0129e570bf3c0e24f4e",
+    "56c81c86ba42f2605ea1ddbd8c8021cef4c88c17e40cbab54b16afbb96df4def"
+   ],
+   "Casibus/Transfer.lean": [
+    "1cad525c73a719ba8899180528000dac437da1a8",
+    "d867562feed58b01cb97cf9590b4c92ff46e496c15c4db9187e13d902fdcdf49"
+   ],
+   "Casibus/Weights.lean": [
+    "177ff954d69435b369e24d6e2f5f2702c5706f9b",
+    "b3009ae0f04a99b8573a64e1663da275d5801b85ce4851bbd84deab454557a2f"
+   ],
+   "Casibus.lean": [
+    "eb257fd71dc85738ca1377b49907d9a73ac25ce2",
+    "6afe1e636ffc8826a51028b047fdb723a63722659839f8d8d206cb5223b38456"
+   ],
+   "lake-manifest.json": [
+    "7037c0a727dd8d60d664d9bcb9e8d5ac26e9cfb5",
+    "d200a556892670b29d8d2c99dce3f654782607dfaad10a52a4f4b3880c352a91"
+   ],
+   "lakefile.toml": [
+    "4fc4e589291543ebcddb97ad64e354d57b1bca30",
+    "89f88fcf146e5c5381693a93d522b13e9c80ddcbb7659e9ee9a5063d89d6135e"
+   ],
+   "lean-toolchain": [
+    "27eb7cb9b55fe3ff08f63f01d77c471703db8820",
+    "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+   ]
+  }
+ },
+ "split": {
+  "ref": "44b710c944b04a76dced10cbf7e87af0311cdb5a",
+  "repository_full_name": "Ovidio1988/Erdos-167-Tuza",
+  "files": {
+   "Pivot.lean": [
+    "a2925c8416b226f50c6d2050629a15672e9b21f8",
+    "5b583c507f5e82b43b869b2b3829f313b56a8a49b47c8c678b43d26a1dd01b0a"
+   ],
+   "check_pivots.py": [
+    "d0a4c37abcb7fbfebd557f4710b056481d4a5e1e",
+    "e92b89c486c8be1e341120914b852c1a5a6f0c4ed6919e86bb2113cef7600311"
+   ],
+   "Dense.lean": [
+    "c7c822244357f5d394c267e70c6f6ec2c98d18bb",
+    "0043d47e33e60b0e51d94ef4a541aa441c8058d33d060ce4c0b5454e079c7986"
+   ],
+   "Cyclic.lean": [
+    "25902fd29aad1e34d9b8a122f169c97f1e672fe5",
+    "1e45901676bc899054a35a5663cc624be44f21c6820b8ed0f496ccae4d31d5f2"
+   ],
+   "Unrestricted.lean": [
+    "4d043c53e10577c89e996d0b5ee88ed49e7b836e",
+    "dce70e8d41d26343e7479b3ae3db7fd863aa4ada22e776c35dd26b9240e3f4e5"
+   ],
+   "Mixed.lean": [
+    "c1b3138a4ee3e03e39371563df6108227128861e",
+    "342643205d919bca4c6107be0b8accadeafb43c1b3d64467b5ab03dcde41c278"
+   ],
+   "CheckSplit.lean": [
+    "69c2c5e1ceb9ce2912f43cbdd9ab86b004d9eca3",
+    "89b46dd5b6839a3bd12689bafc4b9799e1c072222522d24bd123e97b630a8269"
+   ],
+   "lakefile.toml": [
+    "4fc4e589291543ebcddb97ad64e354d57b1bca30",
+    "89f88fcf146e5c5381693a93d522b13e9c80ddcbb7659e9ee9a5063d89d6135e"
+   ],
+   "lean-toolchain": [
+    "27eb7cb9b55fe3ff08f63f01d77c471703db8820",
+    "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+   ],
+   "lake-manifest.json": [
+    "7037c0a727dd8d60d664d9bcb9e8d5ac26e9cfb5",
+    "d200a556892670b29d8d2c99dce3f654782607dfaad10a52a4f4b3880c352a91"
+   ],
+   "Casibus.lean": [
+    "eb257fd71dc85738ca1377b49907d9a73ac25ce2",
+    "6afe1e636ffc8826a51028b047fdb723a63722659839f8d8d206cb5223b38456"
+   ],
+   "AuditDegreeFour.lean": [
+    "f50d38aabc339cf44319943d7c8e14489848ad37",
+    "227380e294503d797a04af42258fe0a4a2c6cebb91c5f41a6fb97fe196450fb3"
+   ],
+   "Casibus/Balances.lean": [
+    "2296cd115f5bf1e336d87d1b4b850e7b7bb90707",
+    "b34c63f764d83a01ee53419f3636e60dcaf000197ba584bc4f380b6d453a7d29"
+   ],
+   "Casibus/Bridge.lean": [
+    "7a8f38a965be0fec04a10a72b7bdb01c014d9747",
+    "781b96e76ea8d8ccab11771ebb1f79a4d9b0ad59227d60420cbae7dd279dded5"
+   ],
+   "Casibus/Connected.lean": [
+    "7b2ae431c8c90e8d9bc76c64aec20c0787ba2a82",
+    "4784caba2c1445be4c32cedaedb7e2c645a1ecc1265cb61ad78d002dc61910f5"
+   ],
+   "Casibus/Coordination.lean": [
+    "dca912da190df013c6d7c580a992e240e4e26a7a",
+    "09bbc128fe2d6066ce8a06bd72bdc6f5fa16a02eef0df47684533d62c6022710"
+   ],
+   "Casibus/Cross.lean": [
+    "f6db69dc070e52912176236f4db48b0aa2da1d5a",
+    "cbeecd3480380cf847ffb3a1afc630db56fa76500352078070bab393a4c543f8"
+   ],
+   "Casibus/CrossBase.lean": [
+    "2a284a6eb347c8a2d7b3112844d4546edc8c409d",
+    "dfef9ae282ce49c05b5b62d995cd8d9dfa0a22e862d6c3d59e89b366da173df7"
+   ],
+   "Casibus/CrossBridge.lean": [
+    "021bc4954c1db92c4227adab92d49dda6319451f",
+    "d8fad66b52d2184c9b4943417e691486746a2d2c27ce10f6df3261e4e59c24c5"
+   ],
+   "Casibus/CrossErase.lean": [
+    "05add59065734cabafba6678a13714169e138946",
+    "c9692cb165a41c2dbce118ff696a8106ecf5e8bb779002d4301892f6655c560b"
+   ],
+   "Casibus/CrossNetwork.lean": [
+    "52809c07a283d340bece2e442a57bcd156c7d640",
+    "db267298f70b5924a6b928803ddd0946c8ac952952f8863aaa6db4dd54d4e876"
+   ],
+   "Casibus/DegreeFour.lean": [
+    "f2b9a353dbc678d660249b5ff61e24c42d4b8f3c",
+    "4481d22e3280c29c97ae69361debf356ddf4e6a6fea80ebae3882e8b978d35ae"
+   ],
+   "Casibus/DegreeLists.lean": [
+    "77fa68cc25f20af4c64a6c25c581645d318b3944",
+    "105884f1d616c569b295bb5a2cbc130407d418da9bf92d89b26ac4e396168a95"
+   ],
+   "Casibus/Fair.lean": [
+    "9e8acc50039c626e59ebfc1ef520fb86018f57ca",
+    "1a64bf91f9d1ec24dc4cf97237d7424ada59da0bfe025f3c0731b9d1bbe47120"
+   ],
+   "Casibus/FairBase.lean": [
+    "c1b5dbcffbaeed1d813edfc55308a662d922615f",
+    "74d29e2e74bad48a143ef932723a516a217d4751b096ae823276ef190bfebc35"
+   ],
+   "Casibus/FairLeft.lean": [
+    "5893f67b72bf252bf4f2cd549f73ffc9f7ae3fc8",
+    "6e2fa59e5c6e00e0af30a94388685e93f16d78f6da15ca2d1a582ccb8e7a1239"
+   ],
+   "Casibus/Four.lean": [
+    "e3801a4ab0e2dea38eace3c99f7c119e3cb06d9e",
+    "7d6663a80709e73808a8a5478172415970d4a4b2f600fb1215716150636c6f55"
+   ],
+   "Casibus/Graph.lean": [
+    "21cf76df3bdc5505b8d4a41d2927725660b253a5",
+    "9af52f9c44241645e650875453c64c24c69ba5967eccfe3bf8bf9c947d55ea18"
+   ],
+   "Casibus/Independent.lean": [
+    "bcd04291b6c8574393829e8fba43b1c7133cb674",
+    "daee4c23440123bc7e0d4321e2c61c4810de3af6ba35596bf5f1f922702e40f2"
+   ],
+   "Casibus/Lists.lean": [
+    "448b0102c2715fbe6830ec7c2d1c414cfbea1fd1",
+    "df26cc1da0460b472480349b50380d2b1ce06a46bd75d01140a0f3a85dba2c74"
+   ],
+   "Casibus/ListsBase.lean": [
+    "f8ce6fa5ba07e816106a03d8448518ea43c0c26b",
+    "9b4d696cb33812cea90fd2d51798fef669634f21437151d100ef9f0c341f30d7"
+   ],
+   "Casibus/ListsGather.lean": [
+    "52755d332c41b752704fdaee9f2f0400cfa0029c",
+    "e95e923165fe738f294896b28116e52e6e393c7cb7b56900d8a8eba87b0a9b1f"
+   ],
+   "Casibus/ListsLocal.lean": [
+    "f53e2a0240c8b3ddee5e2387acb175d5ec39038d",
+    "0f0579cee568a9969d754beaec1cdc636fa6fc0a3a5ad05011cce5f9f978f40a"
+   ],
+   "Casibus/ListsRounds.lean": [
+    "805845f224bb8dbbab79f2a93d39db82c7e754b9",
+    "6a84db8ce92f39807424ac6ffdfbe187c1ca4a3696ee9f7afd033eef106a92db"
+   ],
+   "Casibus/ListsState.lean": [
+    "fbbe2708ed5d213065e26beaf34306b08e0b760e",
+    "3f962127864774c4414ecb0161e4e8f1ab95922a7c89803625e6e3211c192890"
+   ],
+   "Casibus/Local.lean": [
+    "5eeb404dc03f394e9cea8b24c62a6e57e664ee6f",
+    "47fc29728903c0142ab6aa20cb5f765c61b8baa61bc00a746fb4f0e53f2f9689"
+   ],
+   "Casibus/Margin.lean": [
+    "a297f7fac32d8dd66625d56bebec176170ffdcba",
+    "6b886d2abd61b38185d3e56d17a3aa29f10ae49108b26dc908b20201f2c0eed2"
+   ],
+   "Casibus/MinMatching.lean": [
+    "87515f4ab1e1167a6f1397b8a80fdb42fa445043",
+    "a9a0f00e3dfc3a96fc0e48d52d1922fa621953f7df6f15984b5351c1a7adcf29"
+   ],
+   "Casibus/MinMatchingGap.lean": [
+    "52ec6fe59b4e18833b056ba7494b3f9fc311805b",
+    "3dc0ce7cd6bf7fa3c23fed1ac04ba708d527475dbb771f305b292e8425569708"
+   ],
+   "Casibus/MinMatchingResidual.lean": [
+    "87f44c047a87120894e19cbce92b4b793c8bdd54",
+    "cfd29f119434ff4962f62a60b74570086e7dbf0c23688ad501ad55746f5e3f0c"
+   ],
+   "Casibus/MinMatchingTypes.lean": [
+    "2ee1a791e6bb84b42ff4531b69946ddbcd729917",
+    "734425c3849f31333f9572d02fa2e3068a814cf681d232c63ddde0d390bc2c10"
+   ],
+   "Casibus/Pair.lean": [
+    "9b565fa0686ea6e8f3eec8bff70e510189829e4e",
+    "68f38816b1c7389defa15c9decfb908c427d602bece237d055ecc762b058fc4d"
+   ],
+   "Casibus/Profiles.lean": [
+    "df72a27477b27b1983d1e81223d31dda4d92a9bb",
+    "fe141f963fcd3d013991ca0d3dae7fe4e80b0272ec8e12e639edf6f0b75856e3"
+   ],
+   "Casibus/Profiles12.lean": [
+    "2cafc460681ed2c91547fabc33f5ada188e0bd70",
+    "527e90751553bfcd27e5cc0fba7c43b8001bffadc51e970ed7ae9806a8bd9fdd"
+   ],
+   "Casibus/Robust.lean": [
+    "9b6621bc2eca54c968d4f23fd39de544934fc08f",
+    "fc76c785d329852b694b833bed467c66b03ecc5b1ecb7329d1d301aed649ce73"
+   ],
+   "Casibus/Short.lean": [
+    "7e0f00f333ad32371513138102727bc2c5e9c439",
+    "8d50b004e4c193be677f0aa6fbdc4ba753886952f7d5ac5d89d18f0613f5ba50"
+   ],
+   "Casibus/SplitBase.lean": [
+    "6e161aafbfca9ef7947ca7d702b1b285650446c5",
+    "06ffde1809aa9246563206ea674cc40e01edb6b491e178e5bcbf08e36a066107"
+   ],
+   "Casibus/SplitExample.lean": [
+    "bcace465b908069ba800058c7400e1986bc5c458",
+    "84b996d02047615e63d0d751307c193832ad374e58fb3a2b0ed1aea1134a5abc"
+   ],
+   "Casibus/SplitFinite.lean": [
+    "c0888872fadd553ae8adebc3e31d24420bc2812a",
+    "31eb7f33489c318c5be758cce277fc1af578758cd9cecc1f2895b51d6e9a97fe"
+   ],
+   "Casibus/SplitPacking.lean": [
+    "501f7f6a4a61113478efd65f8f0f5c9450cf4289",
+    "a0efd7723da8a14d9ebd7d51806cfe731ecff9812c0c553945a8163b3c4142d3"
+   ],
+   "Casibus/SplitSupport.lean": [
+    "ba0dbe58675c120da2e59b9a8845ec5b3daf0371",
+    "863eb070777bd31838b6a2c3fb583b7db9ed765f60ceeeb1fe1a25b6f5696189"
+   ],
+   "Casibus/Terminal.lean": [
+    "19a60a90077fc98844313859bad686e1dbed46f0",
+    "1486e7339b51f4ea12f2a442a3d625be7341d817668d7ef1f791001d8e76a8e5"
+   ],
+   "Casibus/TerminalErase.lean": [
+    "8e762247df8fb3a1547cb0129e570bf3c0e24f4e",
+    "56c81c86ba42f2605ea1ddbd8c8021cef4c88c17e40cbab54b16afbb96df4def"
+   ],
+   "Casibus/Transfer.lean": [
+    "1cad525c73a719ba8899180528000dac437da1a8",
+    "d867562feed58b01cb97cf9590b4c92ff46e496c15c4db9187e13d902fdcdf49"
+   ],
+   "Casibus/Weights.lean": [
+    "177ff954d69435b369e24d6e2f5f2702c5706f9b",
+    "b3009ae0f04a99b8573a64e1663da275d5801b85ce4851bbd84deab454557a2f"
+   ]
+  }
+ },
+ "sets": {
+  "ref": "ddcf125da5e2d552d168c5869e3abdea1c480774",
+  "repository_full_name": "Ovidio1988/Erdos-644-Transversals",
+  "files": {
+   "AnyLabels.lean": [
+    "5c1faa275243806966c4a5dca713f064db26a40c",
+    "529e734bc96ea771bd5615889961f04da634940e8594486e3395940fdeee448f"
+   ],
+   "Audit644.lean": [
+    "9b5263fc325233af3127a8131a936d4ffee31b61",
+    "672687329bce668b4aa42513cfdaaeca236f91afde04d23704dffa01f4e14b40"
+   ],
+   "Casibus644.lean": [
+    "a3b5e749e459cd605afb131aa12781548a217336",
+    "ca86ca27e6c41a09c8170d8b53527d00cd22ea902f3d4d34fca234db040f745e"
+   ],
+   "CertBase.lean": [
+    "e7588c5e88611e5497f46c1c8595ab39efa04911",
+    "5cad0a341c257b26851ad9966245ed5841f4e5cf98f83a6dca7aee5207c9270f"
+   ],
+   "CheckLower.lean": [
+    "ae42a331ac49e3b822130efa70b5317139f1b306",
+    "46a8a3eb62bf5894c91ef33ad58ee208011eb47b8698c18a17fd67ee5e85ab0e"
+   ],
+   "Close336.lean": [
+    "50579b536a18ce9414325e1fe28a90857dd787e8",
+    "da1791021f32a2e76cb801770b8c74a07e5a1ca0e92d79d2758f620501425657"
+   ],
+   "Elim.lean": [
+    "71f41586b273089f2d7a449aa2fd349717968057",
+    "19053f0498c6b984b84aad029636227eaf57f12e4ba3cd5fd5aa1008ccc15dbd"
+   ],
+   "Exact644.lean": [
+    "1a382a649d8669032d29091e0bc8b90ac03a6b2e",
+    "04c74f4b85867a437052cf409377394472c9df66ac880320f5ba93b69b34cae2"
+   ],
+   "Grid644.lean": [
+    "102d0e7b7d63abdf66160c794d9e554c83c11a53",
+    "34da6a0a8fc413865614b8d276b7cd44e77d72c7263d91a54f3183bad1024453"
+   ],
+   "Interval644.lean": [
+    "488621f4799e119bdb639145f4b4a5d4da0c43e4",
+    "a9e9a219a22a45886e7c0127959d1cc9ff7625b35d1434d5fef4b1654ab20e86"
+   ],
+   "LocalSeven.lean": [
+    "ba12e8b072ca6743381aa5cb2a05f52ce3fa7280",
+    "6cd71f75ca9c417962e76da7d39a525b9b777c025d811c60c7728ff28eb2a70f"
+   ],
+   "LowerWitness.lean": [
+    "e4372fcbffa21100e41bf2950648aa03b87273ff",
+    "788a5e5590af0955e9b8afe3b907d461bf62e83672ab4007e2433fdd3b5b5c2c"
+   ],
+   "Masks644.lean": [
+    "1e5252f37739628cf4ceea57fc398899651060d8",
+    "5fbad7e920e62f6b6fd2c398dc9425a0c0536f9a2c19d22acf78e21bcec3cf1b"
+   ],
+   "Next336.lean": [
+    "6abb3de2696e79bc6fe2ef78cf5d057b75023714",
+    "cb7ca624e407f837cc736c88abf68285c2ae274acd87e2d229e0b431ac959f48"
+   ],
+   "Next644.lean": [
+    "eb98fc432283d49ecc8d3586a443a3eb9d45198b",
+    "ca0e3a78ded7e6bf564ca3dba126076cd3cf8cdd8059a117420800799cb655af"
+   ],
+   "ParityEnd.lean": [
+    "21b3b4ebb9f38066dee939ea9319b1b1d0e116be",
+    "8446568c79508f8c90fd07b0ee9b396d0907add0faec8fbf29bb71303861df75"
+   ],
+   "Pieces644.lean": [
+    "103d1bbbd568d1f56fb6e12de491a9f33f113332",
+    "a6a254ef491aa4d78a82eafc9b5b6f4a2a8aa5ea5523b31c0e6a6107de693ed2"
+   ],
+   "ProfileCertificate.lean": [
+    "7b4724c1700e8c6a6f71849f190c15b16190a701",
+    "6b8a57e16fe0f24e111016335f5e2da0feeaf61900c3108e650ff1a7ea97d843"
+   ],
+   "RowOrder.lean": [
+    "9d981e858f04c2812e30d645ceeb2bc71151d2f4",
+    "f85baa4819f3533714a310ec676bb362b76a590ae8f3e0742856c1b32c1c7249"
+   ],
+   "Rows0.lean": [
+    "9ed82725d013463f41e5822cf1e80ac67e0481ca",
+    "fac0d1ab9231c99bda80fd327d0f6b1c094e0df15fa6a199c894587cd59dc024"
+   ],
+   "Rows1.lean": [
+    "7a41baa037cdea2bb79e1c7d5f233d9ca2611527",
+    "692b41d5e2fff0ca7d47425e5a8758ace066d4e10856f0077e6288feb0667511"
+   ],
+   "Rows2.lean": [
+    "32fe328d57c838fd5aa8c2ff9a247d1e4f12cb76",
+    "4e0415849e4de89048920537d4fd6ed26059024cba707287fe0c66696626c55f"
+   ],
+   "Rows3.lean": [
+    "40f1a50365994e085b437b89076090c5dd9c0ef6",
+    "a6ff5153b4163174f3c9078d968627adbf3e9a33a9ee17bb13a5236540d2dafa"
+   ],
+   "Spectrum.lean": [
+    "697d53228ebc065902022d40fbd82d6e435b2202",
+    "ecfb815590bd23023499dd183cdfaecab0f270fb7eafcca9bbc0c58b866c83fc"
+   ],
+   "Static644.lean": [
+    "90d0ea72c70b940d0e3c5a4092abf369b258980a",
+    "5ad61cab2f753afe057d3ac2a67c5dec97af5bece56200795efe88b046e9efc6"
+   ],
+   "Upper644.lean": [
+    "a0f44eb18c35bd65c0d8f658f8068e674f0068d8",
+    "15d95d18afe67f065a098ac3809ad9bdab8eb645e33b683ad656be9101c833a6"
+   ],
+   "final.json": [
+    "b411aa8cd2c6b96681cc4c787c4255f378e028fe",
+    "6e2385e690937af4c9bee06a68c48e02dc71944544337ad96233961ebbf11a7f"
+   ],
+   "gen.py": [
+    "1ca817c86b425c745a1f9a5591ceb603a26e9af2",
+    "f86787e8cf5278567432d0710217f21164ce4dae14182a4bc342e8b451b1d669"
+   ],
+   "generate_profiles.py": [
+    "b2565d7b214c4eb8f97de81176310955e85312fa",
+    "98471a6cb791d2816eb11316444c811d7e87557c977fbe7409418f542cab81fa"
+   ],
+   "generate_spectrum.py": [
+    "ba24dc3e7e9e1e5b54b537eaf5e07a40aae42774",
+    "6c50e74d994be322d322f32aa07438735079b7fb47a8609a83651adb421acf67"
+   ],
+   "lean-toolchain": [
+    "27eb7cb9b55fe3ff08f63f01d77c471703db8820",
+    "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+   ],
+   "premises.py": [
+    "69d705b3c1119a223fb307043563edbb4f049594",
+    "bb670883882489fe574f76b22b85a91abb10aa0c58d2b3e1062a5f22a90ab469"
+   ],
+   "rebuild.py": [
+    "7d79293c678e2bab5e19b3ba37cc692a2bc8ca37",
+    "a919803c4009e5c70e03eac9571bdd3908140777c448068815ca070dd6417991"
+   ],
+   "verify.py": [
+    "1231f2aa9735f9e129532473f78bf305f49c8253",
+    "63a2fa414a9e45a535872e2d239137df89defd3ece5b5ed1c3af5e479f8c9bcd"
+   ]
+  }
+ }
+}
