@@ -1,0 +1,42 @@
+name: Check three submissions
+on:
+  push:
+    paths:
+      - "Casibus_Audit_v2.zip"
+      - "Casibus_Audit_v2.zip.sha256"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [arithmetic, degree, split, sets, math167, math644]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check integrity and unpack the audit
+        run: |
+          sha256sum -c Casibus_Audit_v2.zip.sha256
+          unzip -q Casibus_Audit_v2.zip -d audit
+          cd audit
+          sha256sum -c SHA256SUMS
+          python3 -I -B audit.py pins
+      - name: Install official Lean 4.37.0
+        if: matrix.job != 'arithmetic'
+        run: |
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.37.0/lean-4.37.0-linux.tar.zst | tar --zstd -xf - -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+      - name: Reproduce the pinned study
+        if: ${{ !startsWith(matrix.job, 'math') }}
+        run: python3 -I -B audit/audit.py ${{ matrix.job }}
+      - name: Check reference text and compile Mathlib adapters
+        if: startsWith(matrix.job, 'math')
+        run: |
+          cd audit
+          python3 -I -B ci/mathlib.py ${{ matrix.job }}
