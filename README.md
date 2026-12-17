@@ -1,6 +1,6 @@
 # Casibus Perplexis · Erdős 167 and 644
 
-Reproducibility audit v2, 17 December 2026. **Local Lean checks passed. Independent review pending.**
+Reproducibility audit v2.0.1, 17 December 2026. **Local Lean checks passed. Independent review pending.**
 
 This repository is separate from the three original submissions. Each audit targets a specific revision.
 
@@ -11,6 +11,8 @@ This repository is separate from the three original submissions. Each audit targ
 | 644 | The single value f(12,7) = 10, including the known lower bound | [ddcf125](https://github.com/Ovidio1988/Erdos-644-Transversals/tree/ddcf125da5e2d552d168c5869e3abdea1c480774) |
 
 Both general problems remain outside the scope of these results. Automated verification does not establish historical priority or peer acceptance. AI-assisted research by Carlos Ibáñez Sánchez with ChatGPT and Codex.
+
+**Version history.** The [first CI run](https://github.com/Ovidio1988/Casibus-Erdos-Audit-v2/actions/runs/50018756228) verified both graph studies, the sets study, the arithmetic and the Mathlib graph adapter. It rejected a declaration in the new Mathlib adapter for 644. In v2.0.1 that declaration uses set comprehension at line 119 instead of a bare predicate. The pinned inputs and original submissions are unchanged. See [clarifications for reviewers](https://github.com/Ovidio1988/Casibus-Erdos-Audit-v2/blob/main/CLARIFICATIONS.md) for the mathematical details raised in the audit.
 
 ## Local reproduction
 

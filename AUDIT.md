@@ -1,6 +1,8 @@
 # Casibus Perplexis · Guía de revisión de las tres aportaciones
 
-**17 de diciembre de 2026 · Segunda auditoría técnica.** Se conserva cada entrega en su revisión pública. La carpeta pinned/ contiene una selección reproducible de fuentes de cada revisión, sin cambiar sus bytes. Los manuscritos de esta edición se leen por separado. Ningún dictamen externo se presupone.
+**17 de diciembre de 2026 · Segunda auditoría técnica, edición 2.0.1.** Se conserva cada entrega en su revisión pública. La carpeta pinned/ contiene una selección reproducible de fuentes de cada revisión, sin cambiar sus bytes. Los manuscritos de esta edición se leen por separado. Ningún dictamen externo se presupone.
+
+La [primera ejecución pública](https://github.com/Ovidio1988/Casibus-Erdos-Audit-v2/actions/runs/50018756228) detectó un error de tipos en la declaración de una familia de conjuntos del adaptador nuevo de Mathlib para el 644. Esta edición utiliza la notación de conjunto por comprensión en esa línea. CLARIFICATIONS.md reúne las comprobaciones puntuales sobre los tres manuscritos.
 
 ## Qué puede comprobar un tercero
 
